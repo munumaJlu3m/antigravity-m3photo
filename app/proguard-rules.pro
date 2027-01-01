@@ -1,0 +1,2 @@
+-dontwarn java.lang.invoke.StringConcatFactory
+-keepattributes SourceFile,LineNumberTable
